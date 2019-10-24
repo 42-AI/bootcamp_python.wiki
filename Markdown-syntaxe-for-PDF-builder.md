@@ -27,11 +27,9 @@ If you want to use the `pdfbuilder.py` script you have to follow this syntax:
 ```
 
 ### Code section
-<pre><code>
-```  
+<pre><code>```  
 {content}
-```
-</code></pre>
+```</code></pre>
 
 ### Table
 ```
