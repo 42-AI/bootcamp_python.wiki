@@ -1,4 +1,4 @@
-## Welcome to the bootcamp_python wiki! 🚀 
+## Welcome to the Bootcamp Python wiki! 🚀 
 
 This project is a Python programming and Machine Learning bootcamp created by 42 AI.
 
