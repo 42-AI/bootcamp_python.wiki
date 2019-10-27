@@ -17,7 +17,7 @@ Notion 1, Notion 2, ...
 * Your exercices are going to be evaluated by someone else so make sure that variables and functions names are appropriated. 
 * Your man is internet.
 * You can also ask question in the dedicated channel in Slack: 42-ai.slack.com.
-* If you find any issue or mistakes in the subject please create an issue on our dedicated repository on Github:  <href src="https://github.com/42-AI/bootcamp_python/issues"><u><font color=blue>https://github.com/42-AI/bootcamp_python/issues</font></u></href>.
+* If you find any issue or mistakes in the subject please create an issue on our dedicated repository on Github: <href src="https://github.com/42-AI/bootcamp_python/issues"><u><font color=blue>https://github.com/42-AI/bootcamp_python/issues</font></u></href>.
 
 ## Helper 
 
