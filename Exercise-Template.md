@@ -1,3 +1,4 @@
+<pre><code>
 # Exercise 1 - Name of the exercise
 
 |                         |                    |
@@ -12,3 +13,4 @@ Description of the exercise
 ```python
 print("Code example")
 ```
+</code></pre>
