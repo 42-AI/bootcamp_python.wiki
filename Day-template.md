@@ -1,3 +1,5 @@
+<pre><code>
+
 # Bootcamp Python
 
 # Day01 - Theme
@@ -39,3 +41,5 @@ $> which pip
 ### Exercise 3 - Name of the exercise
 
 ### Exercise 4 - Name of the exercise
+
+</code></pre>
