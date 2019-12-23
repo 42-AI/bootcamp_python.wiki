@@ -3,9 +3,9 @@
 
 |                         |                    |
 | -----------------------:| ------------------ |
-|   Turnin directory :    |  ex00              |
+|   Turn-in directory :   |  ex00              |
 |   Files to turn in :    |  *.py              |
-|   Forbidden function :  |  None              |
+|   Forbidden functions : |  None              |
 |   Remarks :             |  n/a               |
 
 Description of the exercise
